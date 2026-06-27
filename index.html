@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What Happens in Armenia Stays in Armenia</title>
+<style>
+:root{
+  --paper:#f7f1e8;
+  --ink:#171514;
+  --muted:#766a5f;
+  --stone:#b88b5d;
+  --deep:#1f2a35;
+}
+*{box-sizing:border-box}
+body{margin:0;background:#e8e0d6;color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+.magazine{max-width:1180px;margin:0 auto;background:var(--paper);box-shadow:0 20px 80px rgba(0,0,0,.18)}
+.page{min-height:920px;position:relative;padding:62px;overflow:hidden;border-bottom:1px solid rgba(0,0,0,.08)}
+.issue-label{font-family:Arial,sans-serif;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-bottom:28px}
+.cover{height:100vh;min-height:920px;color:white;padding:0}
+.cover-bg,.final-bg{position:absolute;inset:0}
+.cover-img,.cover-bg img,.final-bg img{width:100%;height:100%;object-fit:cover;display:block}
+.cover-overlay{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.65),rgba(0,0,0,.12)),linear-gradient(0deg,rgba(0,0,0,.45),transparent)}
+.cover-text{position:absolute;left:70px;bottom:70px;width:78%}
+.kicker{font-family:Arial,sans-serif;letter-spacing:.25em;font-size:12px;margin-bottom:22px}
+.cover h1{font-size:86px;line-height:.88;margin:0;letter-spacing:-.05em}
+.cover h2{font-family:Arial,sans-serif;font-size:34px;letter-spacing:.18em;margin:20px 0}
+.cover p{font-size:24px;margin:0}
+.contents h2,.facts h2,.gallery-page h2{font-size:68px;line-height:.9;margin:0 0 34px;letter-spacing:-.04em}
+.contents-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 44px}
+.toc-row{display:flex;border-top:1px solid #cab9a6;padding:16px 0;gap:18px;align-items:flex-start}
+.toc-row span{font-family:Arial,sans-serif;color:var(--stone);font-weight:bold}
+.toc-row p{margin:0;font-size:20px}
+.intro blockquote{font-size:56px;line-height:1.05;margin:80px 0 30px;letter-spacing:-.04em}
+.intro p,.facts p{font-size:22px;line-height:1.55;max-width:760px;color:#3d3833}
+.intro-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:50px;height:260px}
+.intro-strip img{width:100%;height:100%;object-fit:cover}
+.fact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin:40px 0}
+.fact-grid div{border:1px solid #cdbca9;padding:28px;background:#fbf7f0}
+.fact-grid b{font-family:Arial,sans-serif;text-transform:uppercase;letter-spacing:.12em;font-size:12px;color:var(--stone);display:block;margin-bottom:12px}
+.fact-grid span{font-size:24px}
+.chapter-opener{padding:0;display:grid;grid-template-columns:58% 42%;background:#111;color:white}
+.chapter-image img{width:100%;height:920px;object-fit:cover;display:block}
+.chapter-title{padding:70px;align-self:end}
+.chapter-title span{font-family:Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#d7b98d}
+.chapter-title h2{font-size:58px;line-height:.95;margin:24px 0;letter-spacing:-.05em}
+.chapter-title p{font-size:21px;line-height:1.45;color:#eee}
+.feature{display:grid;grid-template-columns:32% 68%;gap:36px}
+.feature-text h3{font-size:38px;line-height:1;margin:0 0 18px}
+.feature-text p{font-size:18px;line-height:1.55;color:#453f39}
+.small-note{border-left:4px solid var(--stone);padding-left:14px;font-style:italic}
+.photo-grid{display:grid;gap:16px;height:760px}
+.photo-grid img{width:100%;height:100%;object-fit:cover;display:block}
+.grid-1{grid-template-columns:1fr}
+.grid-2{grid-template-columns:1fr 1fr}
+.grid-3{grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr}
+.grid-3 img:first-child{grid-row:span 2}
+.grid-4{grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr}
+.gallery-page{min-height:auto}
+.gallery-page p{font-size:20px;color:var(--muted)}
+.contact-sheet{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.contact-sheet img{width:100%;height:150px;object-fit:cover;display:block}
+.final-page{height:100vh;min-height:920px;color:white;padding:0}
+.final-text{position:absolute;left:70px;bottom:80px}
+.final-text h2{font-size:58px;margin:0;letter-spacing:-.04em}
+.final-text h3{font-size:74px;margin:5px 0 10px;letter-spacing:-.05em}
+.final-text p{font-size:26px}
+@media print{
+  body{background:white}
+  .magazine{box-shadow:none;max-width:none}
+  .page{break-after:page}
+}
+</style>
+</head>
+<body>
+<main class="magazine">
+
+<section class="cover page">
+  <div class="cover-bg"><img class="cover-img" src="assets/photo_033.jpg" alt="Armenia trip photo 33" loading="lazy"></div>
+  <div class="cover-overlay"></div>
+  <div class="cover-text">
+    <div class="kicker">ISSUE 001 · SUMMER 2026</div>
+    <h1>WHAT HAPPENS<br>IN ARMENIA</h1>
+    <h2>STAYS IN ARMENIA</h2>
+    <p>The mountains. The history. The brotherhood.</p>
+  </div>
+</section>
+
+
+<section class="page intro">
+  <div class="issue-label">OPENING NOTE</div>
+  <blockquote>Every trip leaves photographs.<br>The best trips leave stories that can never fully be explained.</blockquote>
+  <p>This issue is not just about Armenia. It is about three friends, impossible landscapes, old cities, inside jokes, airport drama, mountain roads, food, and moments that will only get funnier with time.</p>
+  <div class="intro-strip">
+    <img class="" src="assets/photo_018.jpg" alt="Armenia trip photo 18" loading="lazy">
+    <img class="" src="assets/photo_037.jpg" alt="Armenia trip photo 37" loading="lazy">
+    <img class="" src="assets/photo_051.jpg" alt="Armenia trip photo 51" loading="lazy">
+  </div>
+</section>
+
+
+<section class="page contents">
+  <div class="issue-label">WHAT HAPPENS IN ARMENIA · ISSUE 001</div>
+  <h2>Contents</h2>
+  <div class="contents-grid">
+<div class="toc-row"><span>01</span><p>Dress Like Office for the Trip</p></div><div class="toc-row"><span>02</span><p>First Class Lounge</p></div><div class="toc-row"><span>03</span><p>Stuck at the Airport</p></div><div class="toc-row"><span>04</span><p>Welcome to Yerevan</p></div><div class="toc-row"><span>05</span><p>Ask Girls to Take My Picture</p></div><div class="toc-row"><span>06</span><p>Mount Ararat</p></div><div class="toc-row"><span>07</span><p>Garni Temple</p></div><div class="toc-row"><span>08</span><p>Symphony of Stones</p></div><div class="toc-row"><span>09</span><p>Make It Two</p></div><div class="toc-row"><span>10</span><p>Stealing Lunch Is Better If You Steal From Your Teacher</p></div><div class="toc-row"><span>11</span><p>7 Relationships Ago</p></div><div class="toc-row"><span>12</span><p>Fight With the Girl</p></div><div class="toc-row"><span>13</span><p>Pick Me from the Basement</p></div><div class="toc-row"><span>14</span><p>Overthinking</p></div><div class="toc-row"><span>15</span><p>Connect the Dots</p></div>
+  </div>
+</section>
+
+
+<section class="page facts">
+  <div class="issue-label">ARMENIA AT A GLANCE</div>
+  <h2>Ancient Land, Modern Memories</h2>
+  <div class="fact-grid">
+    <div><b>Capital</b><span>Yerevan</span></div>
+    <div><b>Known for</b><span>Mountains, monasteries, stone architecture</span></div>
+    <div><b>Iconic view</b><span>Mount Ararat from Yerevan</span></div>
+    <div><b>Must-see</b><span>Garni Temple & Symphony of Stones</span></div>
+  </div>
+  <p>Armenia is a country where history is not hidden in museums only. It appears in temple stones, church walls, city squares, mountain roads and quiet views that follow you for the rest of the trip.</p>
+</section>
+
+
+<section class="chapter-opener page">
+  <div class="chapter-image"><img class="" src="assets/photo_002.jpg" alt="Armenia trip photo 2" loading="lazy"></div>
+  <div class="chapter-title">
+    <span>Chapter 01</span>
+    <h2>Dress Like Office for the Trip</h2>
+    <p>Every adventure starts with one person dressed like he has a meeting after landing.</p>
+  </div>
+</section>
+
+<section class="page feature">
+  <div class="issue-label">DRESS LIKE OFFICE FOR THE TRIP</div>
+  <div class="feature-text">
+    <h3>Dress Like Office for the Trip</h3>
+    <p>Every adventure starts with one person dressed like he has a meeting after landing.</p>
+    <p class="small-note">Trip note: some stories are better left half-explained. That is how they become legendary.</p>
+  </div>
+  <div class="photo-grid grid-2">
+<img class="" src="assets/photo_004.jpg" alt="Armenia trip photo 4" loading="lazy"><img class="" src="assets/photo_006.jpg" alt="Armenia trip photo 6" loading="lazy">
+  </div>
+</section>
+
+<section class="chapter-opener page">
+  <div class="chapter-image"><img class="" src="assets/photo_008.jpg" alt="Armenia trip photo 8" loading="lazy"></div>
+  <div class="chapter-title">
+    <span>Chapter 02</span>
+    <h2>First Class Lounge</h2>
+    <p>Comfort before chaos. The calm before the airport story everyone will keep repeating.</p>
+  </div>
+</section>
+
+<section class="page feature">
+  <div class="issue-label">FIRST CLASS LOUNGE</div>
+  <div class="feature-text">
+    <h3>First Class Lounge</h3>
+    <p>Comfort before chaos. The calm before the airport story everyone will keep repeating.</p>
+    <p class="small-note">Trip note: some stories are better left half-explained. That is how they become legendary.</p>
+  </div>
+  <div class="photo-grid grid-2">
+<img class="" src="assets/photo_009.jpg" alt="Armenia trip photo 9" loading="lazy"><img class="" src="assets/photo_011.jpg" alt="Armenia trip photo 11" loading="lazy">
+  </div>
+</section>
+
+<section class="chapter-opener page">
+  <div class="chapter-image"><img class="" src="assets/photo_012.jpg" alt="Armenia trip photo 12" loading="lazy"></div>
+  <div class="chapter-title">
+    <span>Chapter 03</span>
+    <h2>Stuck at the Airport</h2>
+    <p>Every memorable trip begins with a small delay, a bigger confusion, and someone asking what now.</p>
+  </div>
+</section>
+
+<section class="page feature">
+  <div class="issue-label">STUCK AT THE AIRPORT</div>
+  <div class="feature-text">
+    <h3>Stuck at the Airport</h3>
+    <p>Every memorable trip begins with a small delay, a bigger confusion, and someone asking what now.</p>
+    <p class="small-note">Trip note: some stories are better left half-explained. That is how they become legendary.</p>
+  </div>
+  <div class="photo-grid grid-2">
+<img class="" src="assets/photo_013.jpg" alt="Armenia trip photo 13" loading="lazy"><img class="" src="assets/photo_015.jpg" alt="Armenia trip photo 15" loading="lazy">
+  </div>
+</section>
+
+<section class="chapter-opener page">
+  <div class="chapter-image"><img class="" src="assets/photo_016.jpg" alt="Armenia trip photo 16" loading="lazy"></div>
+  <div class="chapter-title">
+    <span>Chapter 04</span>
+    <h2>Welcome to Yerevan</h2>
+    <p>A city of stone, sun, cafés and old stories. Yerevan does not shout; it slowly gets under your skin.</p>
+  </div>
+</section>
+
+<section class="page feature">
+  <div class="issue-label">WELCOME TO YEREVAN</div>
+  <div class="feature-text">
+    <h3>Welcome to Yerevan</h3>
+    <p>A city of stone, sun, cafés and old stories. Yerevan does not shout; it slowly gets under your skin.</p>
+    <p class="small-note">Trip note: some stories are better left half-explained. That is how they become legendary.</p>
+  </div>
+  <div class="photo-grid grid-3">
+<img class="" src="assets/photo_019.jpg" alt="Armenia trip photo 19" loading="lazy"><img class="" src="assets/photo_021.jpg" alt="Armenia trip photo 21" loading="lazy"><img class="" src="assets/photo_023.jpg" alt="Armenia trip photo 23" loading="lazy">
+  </div>
+</section>
+
+<section class="chapter-opener page">
+  <div class="chapter-image"><img class="" src="assets/photo_025.jpg" alt="Armenia trip photo 25" loading="lazy"></div>
+  <div class="chapter-title">
+    <span>Chapter 05</span>
+    <h2>Ask Girls to Take My Picture</h2>
+    <p>Some photos are taken. Some are negotiated with full tourist confidence.</p>
+  </div>
+</section>
+
+<section class="page feature">
+  <div class="issue-label">ASK GIRLS TO TAKE MY PICTURE</div>
+  <div class="feature-text">
+    <h3>Ask Girls to Take My Picture</h3>
+    <p>Some photos are taken. Some are negotiated with full tourist confidence.</p>
+    <p class="small-note">Trip note: some stories are better left half-explained. That is how they become legendary.</p>
+  </div>
+  <div class="photo-grid grid-2">
+<img class="" src="assets/photo_027.jpg" alt="Armenia trip photo 27" loading="lazy"><img class="" src="assets/photo_029.jpg" alt="Armenia trip photo 29" loading="lazy">
+  </div>
+</section>
+
+<section class="chapter-opener page">
+  <div class="chapter-image"><img class="" src="assets/photo_031.jpg" alt="Armenia trip photo 31" loading="lazy"></div>
+  <div class="chapter-title">
+    <span>Chapter 06</span>
+    <h2>Mount Ararat</h2>
+    <p>The mountain stayed in the background like a silent witness to everything.</p>
+  </div>
+</section>
+
+<section class="page feature">
+  <div class="issue-label">MOUNT ARARAT</div>
+  <div class="feature-text">
+    <h3>Mount Ararat</h3>
+    <p>The mountain stayed in the background like a silent witness to everything.</p>
+    <p class="small-note">Trip note: some stories are better left half-explained. That is how they become legendary.</p>
+  </div>
+  <div class="photo-grid grid-3">
+<img class="" src="assets/photo_034.jpg" alt="Armenia trip photo 34" loading="lazy"><img class="" src="assets/photo_036.jpg" alt="Armenia trip photo 36" loading="lazy"><img class="" src="assets/photo_038.jpg" alt="Armenia trip photo 38" loading="lazy">
+  </div>
+</section>
+
+<section class="chapter-opener page">
+  <div class="chapter-image"><img class="" src="assets/photo_040.jpg" alt="Armenia trip photo 40" loading="lazy"></div>
+  <div class="chapter-title">
+    <span>Chapter 07</span>
+    <h2>Garni Temple</h2>
+    <p>Ancient columns, hard sunlight, stone, history — and three friends trying to look serious.</p>
+  </div>
+</section>
+
+<section class="page feature">
+  <div class="issue-label">GARNI TEMPLE</div>
+  <div class="feature-text">
+    <h3>Garni Temple</h3>
+    <p>Ancient columns, hard sunlight, stone, history — and three friends trying to look serious.</p>
+    <p class="small-note">Trip note: some stories are better left half-explained. That is how they become legendary.</p>
+  </div>
+  <div class="photo-grid grid-2">
+<img class="" src="assets/photo_042.jpg" alt="Armenia trip photo 42" loading="lazy"><img class="" src="assets/photo_044.jpg" alt="Armenia trip photo 44" loading="lazy">
+  </div>
+</section>
+
+<section class="chapter-opener page">
+  <div class="chapter-image"><img class="" src="assets/photo_046.jpg" alt="Armenia trip photo 46" loading="lazy"></div>
+  <div class="chapter-title">
+    <span>Chapter 08</span>
+    <h2>Symphony of Stones</h2>
+    <p>Nature pretending to be architecture. Volcanic rock shaped into something almost impossible.</p>
+  </div>
+</section>
+
+<section class="page feature">
+  <div class="issue-label">SYMPHONY OF STONES</div>
+  <div class="feature-text">
+    <h3>Symphony of Stones</h3>
+    <p>Nature pretending to be architecture. Volcanic rock shaped into something almost impossible.</p>
+    <p class="small-note">Trip note: some stories are better left half-explained. That is how they become legendary.</p>
+  </div>
+  <div class="photo-grid grid-3">
+<img class="" src="assets/photo_048.jpg" alt="Armenia trip photo 48" loading="lazy"><img class="" src="assets/photo_050.jpg" alt="Armenia trip photo 50" loading="lazy"><img class="" src="assets/photo_052.jpg" alt="Armenia trip photo 52" loading="lazy">
+  </div>
+</section>
+
+<section class="chapter-opener page">
+  <div class="chapter-image"><img class="" src="assets/photo_054.jpg" alt="Armenia trip photo 54" loading="lazy"></div>
+  <div class="chapter-title">
+    <span>Chapter 09</span>
+    <h2>Make It Two</h2>
+    <p>No explanation needed. The people who know, know.</p>
+  </div>
+</section>
+
+<section class="page feature">
+  <div class="issue-label">MAKE IT TWO</div>
+  <div class="feature-text">
+    <h3>Make It Two</h3>
+    <p>No explanation needed. The people who know, know.</p>
+    <p class="small-note">Trip note: some stories are better left half-explained. That is how they become legendary.</p>
+  </div>
+  <div class="photo-grid grid-1">
+<img class="" src="assets/photo_055.jpg" alt="Armenia trip photo 55" loading="lazy">
+  </div>
+</section>
+
+<section class="chapter-opener page">
+  <div class="chapter-image"><img class="" src="assets/photo_057.jpg" alt="Armenia trip photo 57" loading="lazy"></div>
+  <div class="chapter-title">
+    <span>Chapter 10</span>
+    <h2>Stealing Lunch Is Better If You Steal From Your Teacher</h2>
+    <p>Food, bread, juice, strange decisions, and the kind of jokes that only make sense on a trip.</p>
+  </div>
+</section>
+
+<section class="page feature">
+  <div class="issue-label">STEALING LUNCH IS BETTER IF YOU STEAL FROM YOUR TEACHER</div>
+  <div class="feature-text">
+    <h3>Stealing Lunch Is Better If You Steal From Your Teacher</h3>
+    <p>Food, bread, juice, strange decisions, and the kind of jokes that only make sense on a trip.</p>
+    <p class="small-note">Trip note: some stories are better left half-explained. That is how they become legendary.</p>
+  </div>
+  <div class="photo-grid grid-2">
+<img class="" src="assets/photo_058.jpg" alt="Armenia trip photo 58" loading="lazy"><img class="" src="assets/photo_060.jpg" alt="Armenia trip photo 60" loading="lazy">
+  </div>
+</section>
+
+<section class="chapter-opener page">
+  <div class="chapter-image"><img class="" src="assets/photo_061.jpg" alt="Armenia trip photo 61" loading="lazy"></div>
+  <div class="chapter-title">
+    <span>Chapter 11</span>
+    <h2>7 Relationships Ago</h2>
+    <p>The official unit of time for the Armenia trip.</p>
+  </div>
+</section>
+
+<section class="page feature">
+  <div class="issue-label">7 RELATIONSHIPS AGO</div>
+  <div class="feature-text">
+    <h3>7 Relationships Ago</h3>
+    <p>The official unit of time for the Armenia trip.</p>
+    <p class="small-note">Trip note: some stories are better left half-explained. That is how they become legendary.</p>
+  </div>
+  <div class="photo-grid grid-2">
+<img class="" src="assets/photo_062.jpg" alt="Armenia trip photo 62" loading="lazy"><img class="" src="assets/photo_064.jpg" alt="Armenia trip photo 64" loading="lazy">
+  </div>
+</section>
+
+<section class="chapter-opener page">
+  <div class="chapter-image"><img class="" src="assets/photo_065.jpg" alt="Armenia trip photo 65" loading="lazy"></div>
+  <div class="chapter-title">
+    <span>Chapter 12</span>
+    <h2>Fight With the Girl</h2>
+    <p>Every trip has one story that becomes funnier every time it is retold.</p>
+  </div>
+</section>
+
+<section class="page feature">
+  <div class="issue-label">FIGHT WITH THE GIRL</div>
+  <div class="feature-text">
+    <h3>Fight With the Girl</h3>
+    <p>Every trip has one story that becomes funnier every time it is retold.</p>
+    <p class="small-note">Trip note: some stories are better left half-explained. That is how they become legendary.</p>
+  </div>
+  <div class="photo-grid grid-1">
+<img class="" src="assets/photo_067.jpg" alt="Armenia trip photo 67" loading="lazy">
+  </div>
+</section>
+
+<section class="chapter-opener page">
+  <div class="chapter-image"><img class="" src="assets/photo_068.jpg" alt="Armenia trip photo 68" loading="lazy"></div>
+  <div class="chapter-title">
+    <span>Chapter 13</span>
+    <h2>Pick Me from the Basement</h2>
+    <p>Roads, pickups, wrong exits, and the logistics of brotherhood.</p>
+  </div>
+</section>
+
+<section class="page feature">
+  <div class="issue-label">PICK ME FROM THE BASEMENT</div>
+  <div class="feature-text">
+    <h3>Pick Me from the Basement</h3>
+    <p>Roads, pickups, wrong exits, and the logistics of brotherhood.</p>
+    <p class="small-note">Trip note: some stories are better left half-explained. That is how they become legendary.</p>
+  </div>
+  <div class="photo-grid grid-2">
+<img class="" src="assets/photo_069.jpg" alt="Armenia trip photo 69" loading="lazy"><img class="" src="assets/photo_070.jpg" alt="Armenia trip photo 70" loading="lazy">
+  </div>
+</section>
+
+<section class="chapter-opener page">
+  <div class="chapter-image"><img class="" src="assets/photo_070.jpg" alt="Armenia trip photo 70" loading="lazy"></div>
+  <div class="chapter-title">
+    <span>Chapter 14</span>
+    <h2>Overthinking</h2>
+    <p>We planned many things. The best moments ignored the plan.</p>
+  </div>
+</section>
+
+<section class="page feature">
+  <div class="issue-label">OVERTHINKING</div>
+  <div class="feature-text">
+    <h3>Overthinking</h3>
+    <p>We planned many things. The best moments ignored the plan.</p>
+    <p class="small-note">Trip note: some stories are better left half-explained. That is how they become legendary.</p>
+  </div>
+  <div class="photo-grid grid-1">
+<img class="" src="assets/photo_071.jpg" alt="Armenia trip photo 71" loading="lazy">
+  </div>
+</section>
+
+<section class="chapter-opener page">
+  <div class="chapter-image"><img class="" src="assets/photo_072.jpg" alt="Armenia trip photo 72" loading="lazy"></div>
+  <div class="chapter-title">
+    <span>Chapter 15</span>
+    <h2>Connect the Dots</h2>
+    <p>Mountains, history, city lights, friendship — by the end, it all made sense.</p>
+  </div>
+</section>
+
+<section class="page feature">
+  <div class="issue-label">CONNECT THE DOTS</div>
+  <div class="feature-text">
+    <h3>Connect the Dots</h3>
+    <p>Mountains, history, city lights, friendship — by the end, it all made sense.</p>
+    <p class="small-note">Trip note: some stories are better left half-explained. That is how they become legendary.</p>
+  </div>
+  <div class="photo-grid grid-1">
+<img class="" src="assets/photo_073.jpg" alt="Armenia trip photo 73" loading="lazy">
+  </div>
+</section>
+
+
+<section class="page gallery-page">
+  <div class="issue-label">COMPLETE PHOTO WALL</div>
+  <h2>The Contact Sheet</h2>
+  <p>A fast visual memory wall from the Armenia trip.</p>
+  <div class="contact-sheet">
+<img class="" src="assets/photo_001.jpg" alt="Armenia trip photo 1" loading="lazy"><img class="" src="assets/photo_002.jpg" alt="Armenia trip photo 2" loading="lazy"><img class="" src="assets/photo_003.jpg" alt="Armenia trip photo 3" loading="lazy"><img class="" src="assets/photo_004.jpg" alt="Armenia trip photo 4" loading="lazy"><img class="" src="assets/photo_005.jpg" alt="Armenia trip photo 5" loading="lazy"><img class="" src="assets/photo_006.jpg" alt="Armenia trip photo 6" loading="lazy"><img class="" src="assets/photo_007.jpg" alt="Armenia trip photo 7" loading="lazy"><img class="" src="assets/photo_008.jpg" alt="Armenia trip photo 8" loading="lazy"><img class="" src="assets/photo_009.jpg" alt="Armenia trip photo 9" loading="lazy"><img class="" src="assets/photo_010.jpg" alt="Armenia trip photo 10" loading="lazy"><img class="" src="assets/photo_011.jpg" alt="Armenia trip photo 11" loading="lazy"><img class="" src="assets/photo_012.jpg" alt="Armenia trip photo 12" loading="lazy"><img class="" src="assets/photo_013.jpg" alt="Armenia trip photo 13" loading="lazy"><img class="" src="assets/photo_014.jpg" alt="Armenia trip photo 14" loading="lazy"><img class="" src="assets/photo_015.jpg" alt="Armenia trip photo 15" loading="lazy"><img class="" src="assets/photo_016.jpg" alt="Armenia trip photo 16" loading="lazy"><img class="" src="assets/photo_017.jpg" alt="Armenia trip photo 17" loading="lazy"><img class="" src="assets/photo_018.jpg" alt="Armenia trip photo 18" loading="lazy"><img class="" src="assets/photo_019.jpg" alt="Armenia trip photo 19" loading="lazy"><img class="" src="assets/photo_020.jpg" alt="Armenia trip photo 20" loading="lazy"><img class="" src="assets/photo_021.jpg" alt="Armenia trip photo 21" loading="lazy"><img class="" src="assets/photo_022.jpg" alt="Armenia trip photo 22" loading="lazy"><img class="" src="assets/photo_023.jpg" alt="Armenia trip photo 23" loading="lazy"><img class="" src="assets/photo_024.jpg" alt="Armenia trip photo 24" loading="lazy"><img class="" src="assets/photo_025.jpg" alt="Armenia trip photo 25" loading="lazy"><img class="" src="assets/photo_026.jpg" alt="Armenia trip photo 26" loading="lazy"><img class="" src="assets/photo_027.jpg" alt="Armenia trip photo 27" loading="lazy"><img class="" src="assets/photo_028.jpg" alt="Armenia trip photo 28" loading="lazy"><img class="" src="assets/photo_029.jpg" alt="Armenia trip photo 29" loading="lazy"><img class="" src="assets/photo_030.jpg" alt="Armenia trip photo 30" loading="lazy"><img class="" src="assets/photo_031.jpg" alt="Armenia trip photo 31" loading="lazy"><img class="" src="assets/photo_032.jpg" alt="Armenia trip photo 32" loading="lazy"><img class="" src="assets/photo_033.jpg" alt="Armenia trip photo 33" loading="lazy"><img class="" src="assets/photo_034.jpg" alt="Armenia trip photo 34" loading="lazy"><img class="" src="assets/photo_035.jpg" alt="Armenia trip photo 35" loading="lazy"><img class="" src="assets/photo_036.jpg" alt="Armenia trip photo 36" loading="lazy"><img class="" src="assets/photo_037.jpg" alt="Armenia trip photo 37" loading="lazy"><img class="" src="assets/photo_038.jpg" alt="Armenia trip photo 38" loading="lazy"><img class="" src="assets/photo_039.jpg" alt="Armenia trip photo 39" loading="lazy"><img class="" src="assets/photo_040.jpg" alt="Armenia trip photo 40" loading="lazy"><img class="" src="assets/photo_041.jpg" alt="Armenia trip photo 41" loading="lazy"><img class="" src="assets/photo_042.jpg" alt="Armenia trip photo 42" loading="lazy"><img class="" src="assets/photo_043.jpg" alt="Armenia trip photo 43" loading="lazy"><img class="" src="assets/photo_044.jpg" alt="Armenia trip photo 44" loading="lazy"><img class="" src="assets/photo_045.jpg" alt="Armenia trip photo 45" loading="lazy"><img class="" src="assets/photo_046.jpg" alt="Armenia trip photo 46" loading="lazy"><img class="" src="assets/photo_047.jpg" alt="Armenia trip photo 47" loading="lazy"><img class="" src="assets/photo_048.jpg" alt="Armenia trip photo 48" loading="lazy"><img class="" src="assets/photo_049.jpg" alt="Armenia trip photo 49" loading="lazy"><img class="" src="assets/photo_050.jpg" alt="Armenia trip photo 50" loading="lazy"><img class="" src="assets/photo_051.jpg" alt="Armenia trip photo 51" loading="lazy"><img class="" src="assets/photo_052.jpg" alt="Armenia trip photo 52" loading="lazy"><img class="" src="assets/photo_053.jpg" alt="Armenia trip photo 53" loading="lazy"><img class="" src="assets/photo_054.jpg" alt="Armenia trip photo 54" loading="lazy"><img class="" src="assets/photo_055.jpg" alt="Armenia trip photo 55" loading="lazy"><img class="" src="assets/photo_056.jpg" alt="Armenia trip photo 56" loading="lazy"><img class="" src="assets/photo_057.jpg" alt="Armenia trip photo 57" loading="lazy"><img class="" src="assets/photo_058.jpg" alt="Armenia trip photo 58" loading="lazy"><img class="" src="assets/photo_059.jpg" alt="Armenia trip photo 59" loading="lazy"><img class="" src="assets/photo_060.jpg" alt="Armenia trip photo 60" loading="lazy"><img class="" src="assets/photo_061.jpg" alt="Armenia trip photo 61" loading="lazy"><img class="" src="assets/photo_062.jpg" alt="Armenia trip photo 62" loading="lazy"><img class="" src="assets/photo_063.jpg" alt="Armenia trip photo 63" loading="lazy"><img class="" src="assets/photo_064.jpg" alt="Armenia trip photo 64" loading="lazy"><img class="" src="assets/photo_065.jpg" alt="Armenia trip photo 65" loading="lazy"><img class="" src="assets/photo_066.jpg" alt="Armenia trip photo 66" loading="lazy"><img class="" src="assets/photo_067.jpg" alt="Armenia trip photo 67" loading="lazy"><img class="" src="assets/photo_068.jpg" alt="Armenia trip photo 68" loading="lazy"><img class="" src="assets/photo_069.jpg" alt="Armenia trip photo 69" loading="lazy"><img class="" src="assets/photo_070.jpg" alt="Armenia trip photo 70" loading="lazy"><img class="" src="assets/photo_071.jpg" alt="Armenia trip photo 71" loading="lazy"><img class="" src="assets/photo_072.jpg" alt="Armenia trip photo 72" loading="lazy"><img class="" src="assets/photo_073.jpg" alt="Armenia trip photo 73" loading="lazy">
+  </div>
+</section>
+
+
+<section class="page final-page">
+  <div class="final-bg"><img class="cover-img" src="assets/photo_045.jpg" alt="Armenia trip photo 45" loading="lazy"></div>
+  <div class="cover-overlay"></div>
+  <div class="final-text">
+    <h2>What happens in Armenia...</h2>
+    <h3>...stays in Armenia.</h3>
+    <p>Mostly.</p>
+  </div>
+</section>
+
+</main>
+</body>
+</html>
